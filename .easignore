@@ -1,0 +1,27 @@
+# Dependencies and local tooling
+node_modules/
+.expo/
+.tools/
+.git/
+
+# Local native and generated build output
+android/
+ios/
+dist/
+android-test-dist/
+android-sdk57-test-dist/
+android-final-audit-dist*/
+android-play-audit-dist/
+ios-audit-dist/
+
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+*.log
+
+# Local archives and operating-system files
+*.tar.gz
+Thumbs.db
+.DS_Store
+

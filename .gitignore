@@ -1,0 +1,28 @@
+node_modules/
+.tools/
+.expo/
+dist/
+android-test-dist/
+android-sdk57-test-dist/
+android-final-audit-dist*/
+android-play-audit-dist/
+android/
+ios/
+ios-audit-dist/
+.env
+.env.local
+*.log
+portland-moves-site.tar.gz
+releases/
+
+# Generated store-delivery artwork and device captures. Curated reference
+# images that are already tracked remain available in the repository.
+store-assets/chromebook-*.png
+store-assets/large-screen-*.png
+store-assets/phone-*.png
+store-assets/phone-keep-*.png
+store-assets/tablet10-*.png
+store-assets/play-store-0.5.0/
+store-assets/play-store-0.5.0-polished/*.png
+store-assets/portland-moves-feature-graphic*.png
+store-assets/portland-moves-play-icon-512.png

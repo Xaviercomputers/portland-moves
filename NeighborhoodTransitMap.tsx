@@ -1,0 +1,8 @@
+import React from 'react';
+import { StyleSheet, Text, View } from 'react-native';
+
+export default function NeighborhoodTransitMap({ arrivals }: { lat: number; lng: number; arrivals: Array<{ route: string; stop: string }>; onArrival?: (arrival: any) => void; onInteractionChange?: (active: boolean) => void }) {
+  return <View style={styles.map}><Text style={styles.kicker}>CLOSE NEIGHBORHOOD VIEW</Text><Text style={styles.title}>Live stop map</Text><Text style={styles.text}>{arrivals.length ? `${arrivals.length} nearby departures are ready. The interactive close-up map will be included in the next Android update.` : 'Use your location to find nearby stops and vehicles.'}</Text><View style={styles.street} /><View style={[styles.street, styles.streetTwo]} /><View style={styles.you}><Text style={styles.youText}>YOU</Text></View></View>;
+}
+
+const styles = StyleSheet.create({ map: { height: 320, borderRadius: 20, overflow: 'hidden', backgroundColor: '#DDE8E3', padding: 22, justifyContent: 'flex-end' }, kicker: { color: '#A84C3A', fontSize: 9, fontWeight: '900', letterSpacing: 1.3 }, title: { color: '#173D33', fontSize: 25, fontWeight: '900', marginTop: 5 }, text: { color: '#60736C', fontSize: 12, lineHeight: 18, maxWidth: 300, marginTop: 7 }, street: { position: 'absolute', width: 500, height: 18, backgroundColor: 'rgba(255,255,255,.65)', transform: [{ rotate: '-18deg' }], top: 90, left: -70 }, streetTwo: { transform: [{ rotate: '65deg' }], top: 40, left: 90 }, you: { position: 'absolute', top: 122, left: '50%', marginLeft: -23, width: 46, height: 46, borderRadius: 23, backgroundColor: '#1677D2', borderWidth: 4, borderColor: '#FFF', alignItems: 'center', justifyContent: 'center' }, youText: { color: '#FFF', fontSize: 8, fontWeight: '900' } });

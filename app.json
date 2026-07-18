@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Portland Moves",
+    "slug": "portland-moves",
+    "version": "0.5.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/branding/portland-moves-icon.png",
+    "splash": {
+      "image": "./assets/branding/portland-moves-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#173D33"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/6e746264-bac1-4e0c-8543-ad56365125ad"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.portlandmoves.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Portland Moves uses your location to find nearby TriMet and C-TRAN stops, vehicles, and departures."
+      },
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "org.portlandmoves.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/branding/portland-moves-icon.png"
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Portland Moves to use your location to find nearby TriMet and C-TRAN stops and departures."
+        }
+      ],
+      "expo-updates",
+      "expo-status-bar"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "6e746264-bac1-4e0c-8543-ad56365125ad"
+      }
+    },
+    "owner": "nextstop-training-and-consulting-llc"
+  }
+}
