@@ -1,4 +1,8 @@
-# Portland Moves
+<p align="center">
+  <img src="assets/branding/portland-moves-icon.png" alt="Portland Moves rose transit icon" width="140">
+</p>
+
+<h1 align="center">Portland Moves</h1>
 
 Portland Moves is an independent, Portland-built transit and local-discovery companion for the Portland–Vancouver region. It combines live TriMet and C-TRAN vehicle maps, nearby departures, service alerts, weather, accessible travel preferences, and car-free destination guides in one responsive web and Android experience.
 
